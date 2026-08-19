@@ -6,8 +6,8 @@
   html { scroll-behavior: smooth; }
   body {
     @apply bg-ink text-paper font-sans font-normal antialiased overflow-x-hidden;
-    font-size: 17px;
-    line-height: 1.7;
+    font-size: 16px;
+    line-height: 1.65;
   }
   :focus-visible { @apply outline-none ring-2 ring-pink ring-offset-2 ring-offset-ink rounded-md; }
 }
@@ -20,19 +20,19 @@
     background-clip: text;
     color: transparent;
   }
-  .eyebrow { @apply font-mono text-[13px] sm:text-sm tracking-[0.3em] text-pink mb-3.5; }
-  .sec-title { @apply text-[34px] sm:text-5xl lg:text-[60px] font-extrabold tracking-[-0.035em] leading-[1.06] m-0 mb-4; }
-  .sec-sub { @apply text-muted max-w-[62ch] mb-11 text-[17px]; }
-  .pill { @apply inline-flex items-center gap-2.5 rounded-full px-7 py-[15px] text-base font-semibold transition-all duration-200 hover:-translate-y-0.5; }
+  .eyebrow { @apply font-mono text-[11.5px] sm:text-[12.5px] tracking-[0.28em] text-pink mb-3; }
+  .sec-title { @apply text-[27px] sm:text-[35px] lg:text-[44px] font-extrabold tracking-[-0.035em] leading-[1.08] m-0 mb-3.5; }
+  .sec-sub { @apply text-muted max-w-[60ch] mb-9 text-[15.5px]; }
+  .pill { @apply inline-flex items-center gap-2 rounded-full px-6 py-3 text-[14.5px] font-semibold transition-all duration-200 hover:-translate-y-0.5; }
   .pill-solid { @apply bg-pink text-[#12060D] hover:bg-pink-light hover:shadow-[0_12px_34px_rgba(255,143,199,0.3)]; }
   .pill-outline { @apply border border-white/[0.12] hover:border-pink hover:text-pink; }
-  .chip { @apply font-mono text-[13px] border border-white/[0.12] rounded-full px-[15px] py-[7px] text-[#CFC7D2] transition-colors hover:border-pink/30 hover:text-pink hover:bg-pink/[0.06]; }
+  .chip { @apply font-mono text-[12px] border border-white/[0.12] rounded-full px-[13px] py-[6px] text-[#CFC7D2] transition-colors hover:border-pink/30 hover:text-pink hover:bg-pink/[0.06]; }
   .panel { @apply bg-card border border-white/[0.07] rounded-xl3; }
   .field-input {
-    @apply w-full bg-ink-2 border border-white/[0.12] rounded-2xl px-[17px] py-[15px] text-paper text-base
+    @apply w-full bg-ink-2 border border-white/[0.12] rounded-2xl px-4 py-3 text-paper text-[15px]
            placeholder:text-[#575161] transition-colors focus:outline-none focus:border-pink focus:bg-[#0F0C13];
   }
-  .field-label { @apply block font-mono text-xs tracking-[0.18em] text-muted mb-2.5; }
+  .field-label { @apply block font-mono text-[10.5px] tracking-[0.18em] text-muted mb-2; }
 }
 
 @layer utilities {
@@ -53,7 +53,11 @@
   .reveal-in { @apply opacity-100 translate-y-0; }
 }
 
+@keyframes spin-slow { to { transform: rotate(360deg); } }
+.spin-slow { animation: spin-slow 14s linear infinite; }
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+  .spin-slow { animation: none !important; }
 }

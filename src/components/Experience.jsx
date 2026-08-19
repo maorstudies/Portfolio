@@ -9,18 +9,18 @@ function Row({ item, side }) {
 
   const card = (
     <div
-      className={`panel p-6 sm:p-7 transition-all duration-300 hover:-translate-y-1 hover:border-pink/30
+      className={`panel p-5 sm:p-6 transition-all duration-300 hover:-translate-y-1 hover:border-pink/30
                   ${left ? 'md:text-right md:col-start-1' : 'md:col-start-3'}`}
     >
-      <div className={`flex items-center gap-2.5 font-mono text-[13px] tracking-[0.09em] text-muted mb-3 ${left ? 'md:justify-end' : ''}`}>
+      <div className={`flex items-center gap-2.5 font-mono text-[12px] tracking-[0.09em] text-muted mb-2.5 ${left ? 'md:justify-end' : ''}`}>
         <span className="text-pink"><Icon /></span>
         {item.period}
       </div>
-      <h3 className="text-xl font-bold tracking-[-0.02em] m-0 mb-1">{item.title}</h3>
-      <div className="font-mono text-sm text-lilac mb-3.5">{item.org}</div>
+      <h3 className="text-[18px] font-bold tracking-[-0.02em] m-0 mb-1">{item.title}</h3>
+      <div className="font-mono text-[13px] text-lilac mb-3">{item.org}</div>
       <ul className="list-none m-0 p-0 space-y-2">
         {item.bullets.map((b, i) => (
-          <li key={i} className="text-muted text-[15.5px] leading-[1.6]">
+          <li key={i} className="text-muted text-[14.5px] leading-[1.6]">
             <span className="text-dim">- </span>{b}
           </li>
         ))}
@@ -33,12 +33,12 @@ function Row({ item, side }) {
       {left ? (
         <>
           <div className="hidden md:block">{card}</div>
-          <div className="col-start-1 md:col-start-2 justify-self-start md:justify-self-center w-[15px] h-[15px] rounded-full border-2 border-pink bg-ink shadow-[0_0_0_5px_rgba(255,143,199,0.10)]" />
+          <div className="col-start-1 md:col-start-2 justify-self-start md:justify-self-center w-[13px] h-[13px] rounded-full border-2 border-pink bg-ink shadow-[0_0_0_4px_rgba(255,143,199,0.10)]" />
           <div className="md:hidden">{card}</div>
         </>
       ) : (
         <>
-          <div className="col-start-1 md:col-start-2 justify-self-start md:justify-self-center w-[15px] h-[15px] rounded-full border-2 border-pink bg-ink shadow-[0_0_0_5px_rgba(255,143,199,0.10)]" />
+          <div className="col-start-1 md:col-start-2 justify-self-start md:justify-self-center w-[13px] h-[13px] rounded-full border-2 border-pink bg-ink shadow-[0_0_0_4px_rgba(255,143,199,0.10)]" />
           {card}
         </>
       )}
@@ -51,7 +51,7 @@ export default function Experience() {
   const [btnRef, btnCls] = useReveal()
 
   return (
-    <section id="experience" className="py-20 lg:py-[124px] relative z-10">
+    <section id="experience" className="py-14 lg:py-24 relative z-10">
       <div className="site">
         <div ref={headRef} className={`md:text-center ${headCls}`}>
           <div className="eyebrow">03. WHERE I'VE BEEN</div>
@@ -70,7 +70,7 @@ export default function Experience() {
           ))}
         </div>
 
-        <div ref={btnRef} className={`flex justify-center mt-12 ${btnCls}`}>
+        <div ref={btnRef} className={`flex justify-center mt-10 ${btnCls}`}>
           <a className="pill pill-solid" href={profile.resume} target="_blank" rel="noopener noreferrer">
             <Download /> View Full Resume
           </a>

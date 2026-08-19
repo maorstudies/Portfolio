@@ -18,13 +18,13 @@ export default function Contact() {
   }
 
   const reach = [
-    { icon: <Mail size={21} />, text: profile.email, href: `mailto:${profile.email}` },
-    { icon: <Phone size={21} />, text: profile.phone, href: `tel:${profile.phoneHref}` },
-    { icon: <Pin size={21} />, text: profile.location, href: null },
+    { icon: <Mail size={19} />, text: profile.email, href: `mailto:${profile.email}` },
+    { icon: <Phone size={19} />, text: profile.phone, href: `tel:${profile.phoneHref}` },
+    { icon: <Pin size={19} />, text: profile.location, href: null },
   ]
 
   return (
-    <section id="contact" className="py-20 lg:py-[124px] relative z-10">
+    <section id="contact" className="py-14 lg:py-24 relative z-10">
       <div className="site">
         <div ref={headRef} className={`md:text-center ${headCls}`}>
           <div className="eyebrow">04. WHAT'S NEXT</div>
@@ -38,31 +38,31 @@ export default function Contact() {
         </div>
 
         <div className="grid lg:grid-cols-[.85fr_1.15fr] gap-6 mt-3.5">
-          <div ref={leftRef} className={`panel p-7 sm:p-9 ${leftCls}`}>
+          <div ref={leftRef} className={`panel p-6 sm:p-7 ${leftCls}`}>
             <div className="eyebrow !mb-6">REACH ME</div>
             {reach.map((r) => {
               const inner = (
                 <>
-                  <span className="w-[50px] h-[50px] shrink-0 grid place-items-center rounded-[14px] border border-white/[0.12] text-pink transition-colors group-hover:border-pink group-hover:bg-pink/[0.08]">
+                  <span className="w-[44px] h-[44px] shrink-0 grid place-items-center rounded-[13px] border border-white/[0.12] text-pink transition-colors group-hover:border-pink group-hover:bg-pink/[0.08]">
                     {r.icon}
                   </span>
-                  <span className="text-[16.5px] text-[#DDD5E0] break-words">{r.text}</span>
+                  <span className="text-[15px] text-[#DDD5E0] break-words">{r.text}</span>
                 </>
               )
               return r.href ? (
-                <a key={r.text} href={r.href} className="group flex items-center gap-4 mb-5">{inner}</a>
+                <a key={r.text} href={r.href} className="group flex items-center gap-3.5 mb-4">{inner}</a>
               ) : (
-                <div key={r.text} className="group flex items-center gap-4 mb-5">{inner}</div>
+                <div key={r.text} className="group flex items-center gap-3.5 mb-4">{inner}</div>
               )
             })}
 
-            <div className="h-px bg-white/[0.07] mt-7 mb-6" />
+            <div className="h-px bg-white/[0.07] mt-6 mb-5" />
 
             <div className="flex gap-3">
               {[
-                { href: profile.github, label: 'GitHub', icon: <Github size={21} /> },
-                { href: profile.linkedin, label: 'LinkedIn', icon: <Linkedin size={21} /> },
-                { href: `mailto:${profile.email}`, label: 'Email', icon: <Mail size={21} /> },
+                { href: profile.github, label: 'GitHub', icon: <Github size={19} /> },
+                { href: profile.linkedin, label: 'LinkedIn', icon: <Linkedin size={19} /> },
+                { href: `mailto:${profile.email}`, label: 'Email', icon: <Mail size={19} /> },
               ].map((s) => (
                 <a
                   key={s.label}
@@ -70,7 +70,7 @@ export default function Contact() {
                   target={s.href.startsWith('http') ? '_blank' : undefined}
                   rel="noopener noreferrer"
                   aria-label={s.label}
-                  className="w-[50px] h-[50px] grid place-items-center rounded-[14px] border border-white/[0.12] text-muted transition-all hover:text-pink hover:border-pink hover:bg-pink/[0.08] hover:-translate-y-0.5"
+                  className="w-[44px] h-[44px] grid place-items-center rounded-[13px] border border-white/[0.12] text-muted transition-all hover:text-pink hover:border-pink hover:bg-pink/[0.08] hover:-translate-y-0.5"
                 >
                   {s.icon}
                 </a>
@@ -78,8 +78,8 @@ export default function Contact() {
             </div>
           </div>
 
-          <div ref={rightRef} className={`panel p-7 sm:p-9 ${rightCls}`}>
-            <div className="grid sm:grid-cols-2 gap-[18px] mb-[18px]">
+          <div ref={rightRef} className={`panel p-6 sm:p-7 ${rightCls}`}>
+            <div className="grid sm:grid-cols-2 gap-4 mb-4">
               <div>
                 <label className="field-label" htmlFor="cname">NAME</label>
                 <input id="cname" className="field-input" value={form.name} onChange={set('name')} placeholder="Jane Doe" />
@@ -93,7 +93,7 @@ export default function Contact() {
               <label className="field-label" htmlFor="cmsg">MESSAGE</label>
               <textarea
                 id="cmsg"
-                className="field-input min-h-[170px] resize-y leading-[1.6]"
+                className="field-input min-h-[145px] resize-y leading-[1.6]"
                 value={form.message}
                 onChange={set('message')}
                 placeholder="Tell me about your project or opportunity..."

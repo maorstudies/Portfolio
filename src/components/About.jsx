@@ -17,7 +17,7 @@ export default function About() {
             <p>
               Hello! I'm <b className="text-paper font-semibold">Maor Sabatani</b>, a third-year Computer Science
               student at <span className="text-pink font-medium">HIT - Holon Institute of Technology</span>, currently
-              holding a GPA of 86.75.
+              holding a GPA of 87.
             </p>
             <p>
               I'm a fast learner with strong analytical skills and a real appetite for technical problem-solving. My

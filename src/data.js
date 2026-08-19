@@ -31,11 +31,11 @@ export const projects = [
     repo: 'https://github.com/maorstudies/Crime-Detection---HIT',
   },
   {
-    title: 'Multi-Client Chat Application',
-    tagline: 'TCP client-server chat built on raw sockets',
+    title: 'Computer Networks Project',
+    tagline: 'Multi-threaded TCP chat server and packet analysis',
     description:
-      'A chat application written in Python on top of TCP sockets, handling multiple concurrent clients and message routing. I verified protocol behaviour and connection handling with DNS and TCP traffic analysis in Wireshark rather than trusting the code to be right.',
-    tags: ['Python', 'Sockets', 'TCP/IP', 'Wireshark'],
+      'A two-part networks project. The chat server runs each client on its own thread over raw TCP sockets, with a shared client registry guarded by a lock, username registration and collision checks, direct messaging with @mention routing, and clean recovery when a peer drops mid-conversation. The second part generates raw DNS and TCP traffic in Python and verifies the protocol behaviour against Wireshark captures.',
+    tags: ['Python', 'Sockets', 'Threading', 'TCP/IP', 'Wireshark'],
     repo: 'https://github.com/maorstudies/computer-networks-project',
   },
 ]
@@ -46,7 +46,7 @@ export const timeline = [
     period: '2024 - PRESENT',
     title: 'B.Sc. in Computer Science',
     org: 'HIT - Holon Institute of Technology',
-    bullets: ['GPA: 86.75', 'Data Structures, Algorithms, Computer Networking, OOP, Data Science.'],
+    bullets: ['GPA: 87', 'Data Structures, Algorithms, Computer Networking, OOP, Data Science.'],
   },
   {
     icon: 'shield',

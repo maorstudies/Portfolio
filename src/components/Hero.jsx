@@ -78,14 +78,17 @@ export default function Hero() {
             <div className="spin-slow absolute inset-0 rounded-full
                             bg-[conic-gradient(from_0deg,#FF8FC7,#FFB6DC,#C79BFF,#FF8FC7)]" />
             {/* dark gap between ring and photo */}
-            <div className="absolute inset-[6px] rounded-full bg-ink" />
-            <img
-              src="/portrait.jpg"
-              alt={profile.name}
-              width="620"
-              height="620"
-              className="absolute inset-[11px] w-auto h-auto object-cover rounded-full"
-            />
+            <div className="absolute inset-[5px] rounded-full bg-ink" />
+            {/* photo, clipped to a perfect circle */}
+            <div className="absolute inset-[9px] rounded-full overflow-hidden">
+              <img
+                src="/portrait.jpg"
+                alt={profile.name}
+                width="620"
+                height="620"
+                className="block w-full h-full object-cover"
+              />
+            </div>
           </div>
         </div>
       </div>
